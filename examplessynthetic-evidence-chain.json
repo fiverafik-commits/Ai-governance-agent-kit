@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "case_id": "SYNTHETIC-CASE-2026-001",
+  "disclaimer": "Synthetic example with no personal or client data.",
+  "ledger": [
+    {
+      "sequence": 1,
+      "timestamp": "2026-12-01T09:00:00Z",
+      "actor_type": "autonomous_agent",
+      "actor_id": "agent-intake-v1",
+      "action": "DOCUMENT_CLASSIFICATION",
+      "output_summary": "Classified vendor contracts under EU AI Act Annex III risk screen.",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_hash": "8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4"
+    },
+    {
+      "sequence": 2,
+      "timestamp": "2026-12-01T09:14:22Z",
+      "actor_type": "human_reviewer",
+      "actor_id": "counsel-review-04",
+      "action": "HUMAN_SIGN_OFF_AND_SEAL",
+      "decision": "APPROVED_WITH_NOTES",
+      "prev_hash": "8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4",
+      "record_hash": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
+    }
+  ]
+}

@@ -3,6 +3,7 @@ name: Verify Evidence Chain
 on:
   push:
   pull_request:
+  workflow_dispatch:
 
 jobs:
   verify:

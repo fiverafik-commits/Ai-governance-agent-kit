@@ -1,7 +1,15 @@
+
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "case_id": "SYNTHETIC-CASE-2026-001",
   "disclaimer": "Synthetic example with no personal or client data.",
+  "hash_spec": {
+    "algorithm": "SHA-256",
+    "encoding": "UTF-8",
+    "serialization": "JSON with lexicographically sorted keys and compact separators",
+    "hash_input": "Each record excluding record_hash",
+    "chain_rule": "Each record's prev_hash must equal the preceding record's record_hash. The first record uses 64 zero characters."
+  },
   "ledger": [
     {
       "sequence": 1,
@@ -11,7 +19,7 @@
       "action": "DOCUMENT_CLASSIFICATION",
       "output_summary": "Classified vendor contracts under EU AI Act Annex III risk screen.",
       "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
-      "record_hash": "8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4"
+      "record_hash": "526f7da45f5f5340ced8cccddc2f2546ee0628eb9e9ed89159ae28d86e8969e6"
     },
     {
       "sequence": 2,
@@ -20,8 +28,8 @@
       "actor_id": "counsel-review-04",
       "action": "HUMAN_SIGN_OFF_AND_SEAL",
       "decision": "APPROVED_WITH_NOTES",
-      "prev_hash": "8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4",
-      "record_hash": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
+      "prev_hash": "526f7da45f5f5340ced8cccddc2f2546ee0628eb9e9ed89159ae28d86e8969e6",
+      "record_hash": "929f68d6cd8b186770b75f9e634f799c1bd86caa0e18a9847515ded7e76a2a15"
     }
   ]
 }

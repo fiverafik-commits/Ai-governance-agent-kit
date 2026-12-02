@@ -1,6 +1,6 @@
 
 {
-  "schema_version": "hash_spec",
+  "schema_version": "1.1",
   "case_id": "SYNTHETIC-CASE-2026-001",
   "disclaimer": "Synthetic example with no personal or client data.",
   "hash_spec": {
